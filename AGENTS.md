@@ -1,5 +1,13 @@
 # Zhang Yue personal website
 
+## Commitment Atlas addition (27 November 2026)
+
+- The owner requested The Commitment Atlas on both the open-source tools page and the SPAR entry. The current directory now has five projects: The Commitment Atlas, Gradual Disempowerment Dashboard, AI Governance Ecosystem, HDB Housing Monetisation Guide, and BookWith. This supersedes the four-project directory descriptions below.
+- The Atlas card links to https://nekocchi-0417.github.io/The-Commitment-Atlas/ and https://github.com/nekocchi-0417/The-Commitment-Atlas, uses an authentic dashboard screenshot (`assets/images/app-atlas.jpg`), retains an in-progress label, and credits Shagufta Sen.
+- SPAR retains the institutional-models description and adds a link describing the Atlas as a prototype exploring historical red lines and potential lessons for AI governance. Do not imply the proposed AI lessons have been independently validated.
+- Preserve all other homepage content and existing project cards. The tools page's `#commitment-atlas` fragment links directly to the new entry.
+- Checked the five-card directory, preview-image loading and SPAR link at desktop and 390px widths. Both pages fit the phone viewport without horizontal overflow; existing project destinations and homepage content are retained.
+
 ## Current scope
 
 **Current visual tone:** the owner found the first reference-inspired update “a little too cutesy.” Keep warmth in clear, conversational wording, serif type, the cream/rust palette, and thoughtful hierarchy. The greeting is text-only again. Do not restore doodles, irregular decorative shapes, rotating / tilting / lifting elements, playful wordplay, or pill-shaped preview labels. Keep the useful app previews and native reading disclosures with quiet colour / focus feedback.
